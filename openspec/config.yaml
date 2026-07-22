@@ -10,14 +10,16 @@ context: |
 
   Git workflow:
   - Repo: https://github.com/sorivma/sov-postwar-ett1960
-  - Branch model: main (production) ← develop (integration) ← feature/*
-  - Always work on develop or feature/* branches
+  - Branches: main (production) ← develop (integration) ← feature/* (changes)
+  - Current branch: develop
 
-  Post-archive automation (MUST execute after every /opsx-archive):
-  1. Sync delta specs → openspec/specs/ (already done by archive)
-  2. git add -A && git commit -m "feat: archive <change-name> — specs synced"
-  3. git push origin <current-branch>
-  4. If on feature/* or develop: gh pr create --base develop --head <branch> (or --base main if on develop)
-  5. If PR already exists: update title/body with latest changes
+  opsx-sync automation (MUST execute on every /opsx-sync or sync step in /opsx-archive):
+  1. Copy delta specs from openspec/changes/<name>/specs/ → openspec/specs/
+  2. git add -A
+  3. git commit -m "feat: sync specs for <change-name>"
+  4. git push origin $(git branch --show-current)
+  5. If on feature/*: gh pr create --base develop --head <branch> --title "feat: <change-name>" --body "Specs synced from change."
+  6. If PR already exists for this branch: gh pr edit --title "feat: <change-name> (updated)"
+  7. If on develop: merge to main via PR if not already open
 
-  This ensures every archived change is committed and a PR is open for review.
+  This ensures every synced change is committed, pushed, and has an open PR for review.
