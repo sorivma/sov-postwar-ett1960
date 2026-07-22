@@ -1,0 +1,78 @@
+# Validate HoI4 mod files on push
+name: Validate Mod
+
+on:
+  push:
+    branches:
+      - 'feature/**'
+      - 'feat/**'
+      - develop
+  pull_request:
+    branches:
+      - develop
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check file encoding (UTF-8 BOM for .yml)
+        run: |
+          echo "Checking .yml files for UTF-8 BOM..."
+          find src/localisation -name "*.yml" | while read f; do
+            if [ -f "$f" ]; then
+              HEADER=$(head -c 3 "$f" | xxd -p)
+              if [ "$HEADER" != "efbbbf" ]; then
+                echo "WARNING: $f missing UTF-8 BOM (required by HoI4)"
+              else
+                echo "OK: $f"
+              fi
+            fi
+          done
+
+      - name: Validate decision files structure
+        run: |
+          echo "Checking decisions for matching brackets..."
+          for f in $(find src/common/decisions -name "*.txt"); do
+            OPEN=$(grep -o '{' "$f" | wc -l)
+            CLOSE=$(grep -o '}' "$f" | wc -l)
+            if [ "$OPEN" != "$CLOSE" ]; then
+              echo "ERROR: $f — bracket mismatch ($OPEN open vs $CLOSE close)"
+              exit 1
+            else
+              echo "OK: $f ($OPEN brackets matched)"
+            fi
+          done
+
+      - name: Check namespace uniqueness
+        run: |
+          echo "Checking event namespaces..."
+          grep -rh "namespace\s*=" src/events/ | sort | uniq -d && echo "WARNING: Duplicate namespace found!" || echo "OK: all namespaces unique"
+
+      - name: Validate scripted effects/triggers
+        run: |
+          for f in $(find src/common/scripted_effects src/common/scripted_triggers -name "*.txt" 2>/dev/null); do
+            OPEN=$(grep -o '{' "$f" | wc -l)
+            CLOSE=$(grep -o '}' "$f" | wc -l)
+            if [ "$OPEN" != "$CLOSE" ]; then
+              echo "ERROR: $f — bracket mismatch ($OPEN vs $CLOSE)"
+              exit 1
+            else
+              echo "OK: $f"
+            fi
+          done
+
+      - name: Check localisation keys
+        run: |
+          echo "Extracting localisation keys used in decisions..."
+          grep -roh 'name = [a-z_]*' src/common/decisions/ | sed 's/name = //' | sort -u > /tmp/used_keys.txt
+          grep -roh '^ [a-z_]*:' src/localisation/ | sed 's/://; s/^ //' | sort -u > /tmp/loc_keys.txt
+          MISSING=$(comm -23 /tmp/used_keys.txt /tmp/loc_keys.txt)
+          if [ -n "$MISSING" ]; then
+            echo "WARNING: Missing localisation keys:"
+            echo "$MISSING"
+          else
+            echo "OK: all decision keys have localisation"
+          fi
