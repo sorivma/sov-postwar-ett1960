@@ -7,3 +7,17 @@ context: |
   Project: Submod adding post-war USSR content (1945-1960)
   Language: Russian for localisation, English optional
   Conventions: Focus IDs use SOV_postwar_*, events use sov_postwar.* namespace
+
+  Git workflow:
+  - Repo: https://github.com/sorivma/sov-postwar-ett1960
+  - Branch model: main (production) ← develop (integration) ← feature/*
+  - Always work on develop or feature/* branches
+
+  Post-archive automation (MUST execute after every /opsx-archive):
+  1. Sync delta specs → openspec/specs/ (already done by archive)
+  2. git add -A && git commit -m "feat: archive <change-name> — specs synced"
+  3. git push origin <current-branch>
+  4. If on feature/* or develop: gh pr create --base develop --head <branch> (or --base main if on develop)
+  5. If PR already exists: update title/body with latest changes
+
+  This ensures every archived change is committed and a PR is open for review.
