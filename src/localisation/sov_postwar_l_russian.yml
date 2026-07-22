@@ -1,0 +1,192 @@
+﻿l_russian:
+ # ============================================================
+ # CATEGORIES
+ # ============================================================
+ sov_postwar_obligations_category:0 "Обязательства перед освобождёнными странами"
+ sov_postwar_europe_settlement_category:0 "Послевоенное урегулирование — Европа"
+ sov_postwar_asia_settlement_category:0 "Послевоенное урегулирование — Азия"
+ sov_postwar_conference_dashboard_category:0 "Обзор конференции"
+
+ # ============================================================
+ # OBLIGATIONS — POLAND
+ # ============================================================
+ sov_postwar_obligation_poland_a:0 "Про-советское правительство"
+ sov_postwar_obligation_poland_b:0 "Коалиция с лондонским правительством"
+ sov_postwar_obligation_poland_c:0 "Свободные выборы"
+ sov_postwar_obligation_poland_a_tt:0 "Польша получит про-советское правительство. Даёт §G+40§! влияния."
+ sov_postwar_obligation_poland_b_tt:0 "Коалиционное правительство с участием лондонских поляков. Даёт §Y+20§! влияния."
+ sov_postwar_obligation_poland_c_tt:0 "Обещание свободных выборов после войны. Даёт §R+10§! влияния. Можно нарушить."
+
+ # ============================================================
+ # OBLIGATIONS — CZECHOSLOVAKIA
+ # ============================================================
+ sov_postwar_obligation_czechoslovakia_a:0 "Про-советское правительство"
+ sov_postwar_obligation_czechoslovakia_b:0 "Национальный фронт"
+ sov_postwar_obligation_czechoslovakia_c:0 "Довоенная демократия"
+ sov_postwar_obligation_czechoslovakia_a_tt:0 "Чехословакия получит про-советское правительство. Даёт §G+40§! влияния."
+ sov_postwar_obligation_czechoslovakia_b_tt:0 "Широкая коалиция Национального фронта. Даёт §Y+20§! влияния."
+ sov_postwar_obligation_czechoslovakia_c_tt:0 "Восстановление довоенной демократии. Даёт §R+10§! влияния."
+
+ # ============================================================
+ # OBLIGATIONS — HUNGARY
+ # ============================================================
+ sov_postwar_obligation_hungary_a:0 "Про-советское правительство"
+ sov_postwar_obligation_hungary_b:0 "Коалиционное правительство"
+ sov_postwar_obligation_hungary_a_tt:0 "Венгрия получит про-советское правительство. Даёт §G+35§! влияния."
+ sov_postwar_obligation_hungary_b_tt:0 "Коалиция с участием умеренных партий. Даёт §Y+20§! влияния."
+
+ # ============================================================
+ # OBLIGATIONS — ROMANIA
+ # ============================================================
+ sov_postwar_obligation_romania_a:0 "Про-советское правительство"
+ sov_postwar_obligation_romania_b:0 "Монархия + компартия"
+ sov_postwar_obligation_romania_a_tt:0 "Румыния получит про-советское правительство. Даёт §G+35§! влияния."
+ sov_postwar_obligation_romania_b_tt:0 "Сохранение монархии с участием компартии в правительстве. Даёт §Y+15§! влияния."
+
+ # ============================================================
+ # OBLIGATIONS — BULGARIA
+ # ============================================================
+ sov_postwar_obligation_bulgaria_a:0 "Про-советское правительство"
+ sov_postwar_obligation_bulgaria_b:0 "Отечественный фронт"
+ sov_postwar_obligation_bulgaria_a_tt:0 "Болгария получит про-советское правительство. Даёт §G+40§! влияния."
+ sov_postwar_obligation_bulgaria_b_tt:0 "Широкая коалиция Отечественного фронта. Даёт §Y+20§! влияния."
+
+ # ============================================================
+ # OBLIGATIONS — YUGOSLAVIA
+ # ============================================================
+ sov_postwar_obligation_yugoslavia_a:0 "Поддержать Тито"
+ sov_postwar_obligation_yugoslavia_b:0 "Коалиция с монархистами"
+ sov_postwar_obligation_yugoslavia_a_tt:0 "Полная поддержка партизан Тито. Даёт §G+50§! влияния."
+ sov_postwar_obligation_yugoslavia_b_tt:0 "Коалиция с королевским правительством в изгнании. Даёт §Y+25§! влияния."
+
+ # ============================================================
+ # OBLIGATIONS — AUSTRIA
+ # ============================================================
+ sov_postwar_obligation_austria_a:0 "Оккупационная зона"
+ sov_postwar_obligation_austria_b:0 "Нейтральная Австрия"
+ sov_postwar_obligation_austria_a_tt:0 "СССР получит зону оккупации в Австрии. Даёт §G+20§! влияния."
+ sov_postwar_obligation_austria_b_tt:0 "Австрия останется нейтральной. Не даёт очков, но §Gснижает напряжённость§!."
+
+ # ============================================================
+ # GERMANY DIVISION
+ # ============================================================
+ sov_postwar_germany_gdr_satellite:0 "ГДР как сателлит"
+ sov_postwar_germany_neutral_unified:0 "Объединённая нейтральная Германия"
+ sov_postwar_germany_full_satellite:0 "Вся Германия — сателлит"
+ sov_postwar_germany_rhine_demil:0 "Демилитаризация Рейна"
+ sov_postwar_germany_reparations_industry:0 "Репарации: промышленность"
+ sov_postwar_germany_reparations_science:0 "Репарации: наука"
+ sov_postwar_germany_berlin_gdr:0 "Берлин — столица ГДР"
+ sov_postwar_germany_gdr_satellite_tt:0 "Стандартный раздел: восточная Германия становится сателлитом СССР. §YСтоимость: 15 очков§!"
+ sov_postwar_germany_neutral_unified_tt:0 "Полный вывод всех войск, нейтральная объединённая Германия. §YСтоимость: 25 очков§!"
+ sov_postwar_germany_full_satellite_tt:0 "§RЭкстрим:§! вся Германия как сателлит СССР. Требует контроль Мюнхена и Гамбурга. §YСтоимость: 40 очков§!"
+ sov_postwar_germany_rhine_demil_tt:0 "Западная Германия без армии первые годы. §YСтоимость: 5 очков§!"
+ sov_postwar_germany_reparations_industry_tt:0 "Демонтаж заводов и вывоз в СССР. §G+заводы§! §YСтоимость: 10 очков§!"
+ sov_postwar_germany_reparations_science_tt:0 "Вывоз учёных и технологий. §GБонус к ракетным и ядерным исследованиям§! §YСтоимость: 15 очков§!"
+ sov_postwar_germany_berlin_gdr_tt:0 "Весь Берлин под контролем СССР. Требует: ГДР как сателлит. §YСтоимость: 10 очков§!"
+
+ # ============================================================
+ # TERRITORIAL REDISTRIBUTION
+ # ============================================================
+ sov_postwar_territory_east_prussia:0 "Восточная Пруссия — СССР"
+ sov_postwar_territory_silesia:0 "Силезия — Польше"
+ sov_postwar_territory_pomerania:0 "Померания — Польше"
+ sov_postwar_territory_oder_neisse:0 "Граница по Одеру-Нейсе"
+ sov_postwar_territory_transcarpathia:0 "Закарпатье — СССР"
+ sov_postwar_territory_bukovina:0 "Буковина — СССР"
+ sov_postwar_territory_bessarabia:0 "Бессарабия — СССР"
+ sov_postwar_territory_pechenga:0 "Печенга — СССР"
+ sov_postwar_territory_east_prussia_tt:0 "Кёнигсберг становится Калининградом. §YСтоимость: 5 очков§!"
+ sov_postwar_territory_silesia_tt:0 "Штат Бреслау и соседние территории передаются Польше. §YСтоимость: 5 очков§!"
+ sov_postwar_territory_pomerania_tt:0 "Данциг, Штеттин и побережье передаются Польше. §YСтоимость: 5 очков§!"
+ sov_postwar_territory_oder_neisse_tt:0 "Польша получает все земли до Одера и Нейсе. §YСтоимость: 10 очков§!"
+ sov_postwar_territory_transcarpathia_tt:0 "Закарпатская область отходит СССР. §YСтоимость: 5 очков§!"
+ sov_postwar_territory_bukovina_tt:0 "Подтверждение передачи Буковины. §YСтоимость: 3 очка§!"
+ sov_postwar_territory_bessarabia_tt:0 "Подтверждение передачи Бессарабии. §YСтоимость: 3 очка§!"
+ sov_postwar_territory_pechenga_tt:0 "Территория от Финляндии отходит СССР. §YСтоимость: 3 очка§!"
+
+ # ============================================================
+ # EASTERN EUROPE SATELLITES
+ # ============================================================
+ sov_postwar_satellite_poland:0 "Польша — сателлит"
+ sov_postwar_satellite_czechoslovakia:0 "Чехословакия — сателлит"
+ sov_postwar_satellite_hungary:0 "Венгрия — сателлит"
+ sov_postwar_satellite_romania:0 "Румыния — сателлит"
+ sov_postwar_satellite_bulgaria:0 "Болгария — сателлит"
+ sov_postwar_satellite_yugoslavia_ally:0 "Югославия — союзник"
+ sov_postwar_satellite_yugoslavia_forced:0 "Югославия — сателлит"
+ sov_postwar_satellite_austria_zone:0 "Австрия — зона СССР"
+ sov_postwar_satellite_austria_neutral:0 "Австрия — нейтральная"
+ sov_postwar_satellite_poland_tt:0 "Польша становится сателлитом СССР. §YСтоимость: 10 очков§!"
+ sov_postwar_satellite_czechoslovakia_tt:0 "Чехословакия становится сателлитом СССР. §YСтоимость: 8 очков§!"
+ sov_postwar_satellite_hungary_tt:0 "Венгрия становится сателлитом СССР. §YСтоимость: 8 очков§!"
+ sov_postwar_satellite_romania_tt:0 "Румыния становится сателлитом СССР. §YСтоимость: 8 очков§!"
+ sov_postwar_satellite_bulgaria_tt:0 "Болгария становится сателлитом СССР. §YСтоимость: 6 очков§!"
+ sov_postwar_satellite_yugoslavia_ally_tt:0 "Тито у власти, Югославия в блоке как союзник. §YСтоимость: 5 очков§!"
+ sov_postwar_satellite_yugoslavia_forced_tt:0 "§RТито смещён§!, жёсткий контроль над Югославией. §YСтоимость: 12 очков§!"
+ sov_postwar_satellite_austria_zone_tt:0 "Половина Австрии под контролем СССР. §YСтоимость: 15 очков§!"
+ sov_postwar_satellite_austria_neutral_tt:0 "Австрия нейтральна. §GСнижает мировую напряжённость§! §YСтоимость: 0 очков§!"
+
+ # ============================================================
+ # OPTIONAL ZONES
+ # ============================================================
+ sov_postwar_optional_greece:0 "Греция — зона влияния"
+ sov_postwar_optional_norway:0 "Северная Норвегия — зона"
+ sov_postwar_optional_greece_tt:0 "Греция попадает в сферу влияния СССР. §YСтоимость: 15 очков§!"
+ sov_postwar_optional_norway_tt:0 "Северная Норвегия под контролем СССР. §YСтоимость: 5 очков§!"
+
+ # ============================================================
+ # ASIA — KOREA
+ # ============================================================
+ sov_postwar_korea_north:0 "Северная Корея — сателлит"
+ sov_postwar_korea_all:0 "Вся Корея — сателлит"
+ sov_postwar_korea_north_tt:0 "Стандартный раздел по 38-й параллели. Северная Корея — сателлит СССР. §YСтоимость: 10 очков§!"
+ sov_postwar_korea_all_tt:0 "§RЭкстрим:§! вся Корея под контролем СССР. Требует контроль Сеула. §YСтоимость: 25 очков§!"
+
+ # ============================================================
+ # ASIA — MANCHURIA
+ # ============================================================
+ sov_postwar_manchuria_china:0 "Маньчжурия — Китаю"
+ sov_postwar_manchuria_soviet:0 "Маньчжурия — под влиянием СССР"
+ sov_postwar_manchuria_china_tt:0 "Маньчжурия передаётся Китаю. §GБесплатно§!"
+ sov_postwar_manchuria_soviet_tt:0 "Создаётся автономный тег Маньчжурии под контролем СССР. §YСтоимость: 15 очков§!"
+
+ # ============================================================
+ # ASIA — ISLANDS
+ # ============================================================
+ sov_postwar_island_sakhalin:0 "Южный Сахалин — СССР"
+ sov_postwar_island_kurils:0 "Курилы — СССР"
+ sov_postwar_island_port_arthur:0 "Порт-Артур — база СССР"
+ sov_postwar_island_hokkaido:0 "Совместная оккупация Хоккайдо"
+ sov_postwar_island_sakhalin_tt:0 "Южный Сахалин отходит СССР. §YСтоимость: 5 очков§!"
+ sov_postwar_island_kurils_tt:0 "Курильские острова отходят СССР. §YСтоимость: 5 очков§!"
+ sov_postwar_island_port_arthur_tt:0 "Военная база СССР в Порт-Артуре (Китай). §YСтоимость: 5 очков§!"
+ sov_postwar_island_hokkaido_tt:0 "Северный Хоккайдо — зона оккупации СССР. §YСтоимость: 20 очков§!"
+
+ # ============================================================
+ # DASHBOARD
+ # ============================================================
+ sov_postwar_dashboard_europe_cities:0 "Ключевые города Европы"
+ sov_postwar_dashboard_asia_cities:0 "Ключевые города Азии"
+ sov_postwar_dashboard_influence:0 "Расклад влияния"
+ sov_postwar_dashboard_points:0 "Баланс очков"
+ sov_postwar_dashboard_europe_cities_tt:0 "§HКлючевые города Европы:§!\n\n§GБерлин§! (64) — 20 очков\n§GВена§! (4) — 10 очков\n§GПрага§! (9) — 10 очков\nВаршава (11) — 5 очков\nБудапешт (43) — 5 очков\nБухарест (46) — 5 очков\nСофия (48) — 5 очков\nБелград (106) — 5 очков\nКёнигсберг (63) — 5 очков\nБреслау (58) — 5 очков\nДанциг (13) — 5 очков\nШтеттин (55) — 3 очка\nДрезден (57) — 3 очка\nЛейпциг (56) — 3 очка\nМюнхен (53) — 3 очка\nГамбург (51) — 3 очка\nКопенгаген (37) — 3 очка\nНарвик (21) — 2 очка\n\n§YПроверьте контроль на карте — очки начисляются только за города под контролем СССР.§!"
+ sov_postwar_dashboard_asia_cities_tt:0 "§HКлючевые города Азии:§!\n\nПхеньян (525) — 10 очков\nСеул (527) — 10 очков\nХарбин (610) — 5 очков\nМукден (609) — 5 очков\nПорт-Артур (608) — 5 очков\nСахалин (403) — 5 очков\nКурилы (404) — 5 очков\n\n§YПроверьте контроль на карте — очки начисляются только за города под контролем СССР.§!"
+ sov_postwar_dashboard_influence_tt:0 "§HРасклад влияния:§!\n\n§YКонференция ещё не началась. Влияние будет определено после капитуляции Германии.§!"
+ sov_postwar_dashboard_points_tt:0 "§HБаланс очков:§!\n\nОчки Европа: [?SOV.sov_postwar_conference_points]\nОчки Азия: [?SOV.sov_postwar_asia_points]\n\n§YТратьте очки на требования в категориях «Послевоенное урегулирование».§!"
+
+ # ============================================================
+ # EVENTS
+ # ============================================================
+ sov_postwar.1.t:0 "Конец послевоенного периода"
+ sov_postwar.1.d:0 "Наступает 1960 год. Период послевоенного урегулирования завершён. СССР вновь свободен в выборе внешнеполитического курса."
+ sov_postwar.1.a:0 "Начинается новая эпоха."
+ sov_postwar.2.t:0 "Конференция по Европе"
+ sov_postwar.2.d:0 "Германия капитулировала. Начинается конференция по послевоенному урегулированию в Европе. У СССР есть [?SOV.sov_postwar_conference_points] очков влияния."
+ sov_postwar.2.a:0 "Определим судьбу Европы."
+ sov_postwar.3.t:0 "Конференция по Азии"
+ sov_postwar.3.d:0 "Япония капитулировала. Начинается конференция по послевоенному урегулированию в Азии. У СССР есть [?SOV.sov_postwar_asia_points] очков влияния."
+ sov_postwar.3.a:0 "Определим судьбу Азии."
+ sov_postwar.4.t:0 "Конференция завершена"
+ sov_postwar.4.d:0 "Все вопросы послевоенного урегулирования решены. Мир вступает в новую эпоху."
+ sov_postwar.4.a:0 "Так тому и быть."

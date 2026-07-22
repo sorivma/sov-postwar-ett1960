@@ -1,0 +1,48 @@
+# Scripted Triggers — Soviet Postwar Conference System
+# Part of sov-postwar-ett1960 submod
+
+# Blocks free war declarations when rails system is active
+# Whitelist: scripted wars (Korea, etc.) can be added as exceptions
+sov_postwar_can_declare_war = {
+	OR = {
+		NOT = { has_global_flag = sov_postwar_rails_active }
+		# Whitelist: scripted wars bypass the lock
+		has_global_flag = sov_postwar_scripted_war_override
+	}
+}
+
+# Phase checks for decision visibility
+sov_postwar_is_counteroffensive_phase = {
+	has_global_flag = sov_postwar_phase_counteroffensive
+}
+
+sov_postwar_is_europe_conference_phase = {
+	has_global_flag = sov_postwar_germany_capitulated
+}
+
+sov_postwar_is_asia_conference_phase = {
+	has_global_flag = sov_postwar_japan_capitulated
+}
+
+# Check if any conference phase is active (for dashboard visibility)
+sov_postwar_any_conference_active = {
+	OR = {
+		has_global_flag = sov_postwar_phase_counteroffensive
+		has_global_flag = sov_postwar_germany_capitulated
+		has_global_flag = sov_postwar_japan_capitulated
+	}
+}
+
+# Check if specific city/state is controlled by SOV (used in dashboard tooltips)
+sov_postwar_controls_state = {
+	is_controlled_by = SOV
+}
+
+# Check if USSR is at war with a specific country
+sov_postwar_at_war_with_germany = {
+	has_war_with = GER
+}
+
+sov_postwar_at_war_with_japan = {
+	has_war_with = JAP
+}

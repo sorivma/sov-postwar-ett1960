@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# HoI4 mod development
+*.zip
+*.bak
+descriptor.mod
+*.save
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+error.log

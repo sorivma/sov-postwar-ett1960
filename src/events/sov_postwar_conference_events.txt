@@ -1,0 +1,87 @@
+# Events — Soviet Postwar Conference System
+# Part of sov-postwar-ett1960 submod
+#
+# ID ranges:
+#   sov_postwar.1 - sov_postwar.9   : Conference timeline & notifications
+#   sov_postwar.10 - sov_postwar.49 : Conference-specific events (reserved)
+
+namespace = sov_postwar
+
+# ============================================================
+# sov_postwar.1 — LIFT RAILS: End of scripted rails system (1960)
+# Fires on January 1, 1960. Removes war declaration lock.
+# ============================================================
+country_event = {
+	id = sov_postwar.1
+	title = sov_postwar.1.t
+	desc = sov_postwar.1.d
+	picture = GFX_report_event_generic_news
+	
+	trigger = {
+		tag = SOV
+		has_global_flag = sov_postwar_rails_active
+		date > 1959.12.31
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sov_postwar.1.a
+		clr_global_flag = sov_postwar_rails_active
+	}
+}
+
+# ============================================================
+# sov_postwar.2 — EUROPEAN CONFERENCE BEGINS
+# Notification when Germany capitulates, shows accumulated points
+# ============================================================
+country_event = {
+	id = sov_postwar.2
+	title = sov_postwar.2.t
+	desc = sov_postwar.2.d
+	picture = GFX_report_event_generic_treaty
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sov_postwar.2.a
+	}
+}
+
+# ============================================================
+# sov_postwar.3 — ASIAN CONFERENCE BEGINS
+# Notification when Japan capitulates, shows accumulated points
+# ============================================================
+country_event = {
+	id = sov_postwar.3
+	title = sov_postwar.3.t
+	desc = sov_postwar.3.d
+	picture = GFX_report_event_generic_treaty
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sov_postwar.3.a
+	}
+}
+
+# ============================================================
+# sov_postwar.4 — CONFERENCE CLOSED
+# Notification when player exhausts all conference points
+# ============================================================
+country_event = {
+	id = sov_postwar.4
+	title = sov_postwar.4.t
+	desc = sov_postwar.4.d
+	picture = GFX_report_event_generic_treaty
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sov_postwar.4.a
+	}
+}

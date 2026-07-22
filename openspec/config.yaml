@@ -1,0 +1,9 @@
+schema: spec-driven
+
+context: |
+  Tech stack: HoI4 Paradox script (focus trees, events, decisions, scripted effects/triggers, localisation)
+  Game: Hearts of Iron IV (1.19.*)
+  Base mod: Extended Tech Tree 1960 (steam id 1778255798)
+  Project: Submod adding post-war USSR content (1945-1960)
+  Language: Russian for localisation, English optional
+  Conventions: Focus IDs use SOV_postwar_*, events use sov_postwar.* namespace

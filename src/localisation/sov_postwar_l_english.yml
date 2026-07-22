@@ -1,0 +1,184 @@
+﻿l_english:
+ # ============================================================
+ # CATEGORIES
+ # ============================================================
+ sov_postwar_obligations_category:0 "Obligations to Liberated Countries"
+ sov_postwar_europe_settlement_category:0 "Postwar Settlement — Europe"
+ sov_postwar_asia_settlement_category:0 "Postwar Settlement — Asia"
+ sov_postwar_conference_dashboard_category:0 "Conference Overview"
+
+ # ============================================================
+ # OBLIGATIONS — POLAND
+ # ============================================================
+ sov_postwar_obligation_poland_a:0 "Pro-Soviet Government"
+ sov_postwar_obligation_poland_b:0 "Coalition with London Poles"
+ sov_postwar_obligation_poland_c:0 "Free Elections"
+ sov_postwar_obligation_poland_a_tt:0 "Poland gets a pro-Soviet government. Grants §G+40§! influence."
+ sov_postwar_obligation_poland_b_tt:0 "Coalition government with London Poles. Grants §Y+20§! influence."
+ sov_postwar_obligation_poland_c_tt:0 "Promise of free elections after the war. Grants §R+10§! influence. Can be broken later."
+
+ # ============================================================
+ # OBLIGATIONS — CZECHOSLOVAKIA
+ # ============================================================
+ sov_postwar_obligation_czechoslovakia_a:0 "Pro-Soviet Government"
+ sov_postwar_obligation_czechoslovakia_b:0 "National Front"
+ sov_postwar_obligation_czechoslovakia_c:0 "Pre-War Democracy"
+ sov_postwar_obligation_czechoslovakia_a_tt:0 "Czechoslovakia gets a pro-Soviet government. Grants §G+40§! influence."
+ sov_postwar_obligation_czechoslovakia_b_tt:0 "Broad National Front coalition. Grants §Y+20§! influence."
+ sov_postwar_obligation_czechoslovakia_c_tt:0 "Restoration of pre-war democracy. Grants §R+10§! influence."
+
+ # ============================================================
+ # OBLIGATIONS — HUNGARY
+ # ============================================================
+ sov_postwar_obligation_hungary_a:0 "Pro-Soviet Government"
+ sov_postwar_obligation_hungary_b:0 "Coalition Government"
+ sov_postwar_obligation_hungary_a_tt:0 "Hungary gets a pro-Soviet government. Grants §G+35§! influence."
+ sov_postwar_obligation_hungary_b_tt:0 "Coalition with moderate parties. Grants §Y+20§! influence."
+
+ # ============================================================
+ # OBLIGATIONS — ROMANIA
+ # ============================================================
+ sov_postwar_obligation_romania_a:0 "Pro-Soviet Government"
+ sov_postwar_obligation_romania_b:0 "Monarchy + Communists"
+ sov_postwar_obligation_romania_a_tt:0 "Romania gets a pro-Soviet government. Grants §G+35§! influence."
+ sov_postwar_obligation_romania_b_tt:0 "Monarchy preserved with communist participation. Grants §Y+15§! influence."
+
+ # ============================================================
+ # OBLIGATIONS — BULGARIA
+ # ============================================================
+ sov_postwar_obligation_bulgaria_a:0 "Pro-Soviet Government"
+ sov_postwar_obligation_bulgaria_b:0 "Fatherland Front"
+ sov_postwar_obligation_bulgaria_a_tt:0 "Bulgaria gets a pro-Soviet government. Grants §G+40§! influence."
+ sov_postwar_obligation_bulgaria_b_tt:0 "Broad Fatherland Front coalition. Grants §Y+20§! influence."
+
+ # ============================================================
+ # OBLIGATIONS — YUGOSLAVIA
+ # ============================================================
+ sov_postwar_obligation_yugoslavia_a:0 "Support Tito"
+ sov_postwar_obligation_yugoslavia_b:0 "Coalition with Monarchists"
+ sov_postwar_obligation_yugoslavia_a_tt:0 "Full support for Tito's partisans. Grants §G+50§! influence."
+ sov_postwar_obligation_yugoslavia_b_tt:0 "Coalition with the royal government-in-exile. Grants §Y+25§! influence."
+
+ # ============================================================
+ # OBLIGATIONS — AUSTRIA
+ # ============================================================
+ sov_postwar_obligation_austria_a:0 "Occupation Zone"
+ sov_postwar_obligation_austria_b:0 "Neutral Austria"
+ sov_postwar_obligation_austria_a_tt:0 "USSR gets an occupation zone in Austria. Grants §G+20§! influence."
+ sov_postwar_obligation_austria_b_tt:0 "Austria remains neutral. No points, but §Greduces tension§!."
+
+ # ============================================================
+ # GERMANY DIVISION
+ # ============================================================
+ sov_postwar_germany_gdr_satellite:0 "GDR as Satellite"
+ sov_postwar_germany_neutral_unified:0 "United Neutral Germany"
+ sov_postwar_germany_full_satellite:0 "All Germany as Satellite"
+ sov_postwar_germany_rhine_demil:0 "Demilitarize Rhineland"
+ sov_postwar_germany_reparations_industry:0 "Reparations: Industry"
+ sov_postwar_germany_reparations_science:0 "Reparations: Science"
+ sov_postwar_germany_berlin_gdr:0 "Berlin as GDR Capital"
+ sov_postwar_germany_gdr_satellite_tt:0 "Standard division: East Germany becomes USSR satellite. §YCost: 15 points§!"
+ sov_postwar_germany_neutral_unified_tt:0 "Full withdrawal of all troops, neutral unified Germany. §YCost: 25 points§!"
+ sov_postwar_germany_full_satellite_tt:0 "§RExtreme:§! all Germany as USSR satellite. Requires Munich and Hamburg control. §YCost: 40 points§!"
+ sov_postwar_germany_rhine_demil_tt:0 "West Germany without army for early years. §YCost: 5 points§!"
+ sov_postwar_germany_reparations_industry_tt:0 "Dismantle factories and relocate to USSR. §G+factories§! §YCost: 10 points§!"
+ sov_postwar_germany_reparations_science_tt:0 "Transfer scientists and technology. §GBonus to rocket and nuclear research§! §YCost: 15 points§!"
+ sov_postwar_germany_berlin_gdr_tt:0 "All Berlin under USSR control. Requires: GDR as satellite. §YCost: 10 points§!"
+
+ # ============================================================
+ # TERRITORY
+ # ============================================================
+ sov_postwar_territory_east_prussia:0 "East Prussia to USSR"
+ sov_postwar_territory_silesia:0 "Silesia to Poland"
+ sov_postwar_territory_pomerania:0 "Pomerania to Poland"
+ sov_postwar_territory_oder_neisse:0 "Oder-Neisse Line"
+ sov_postwar_territory_transcarpathia:0 "Transcarpathia to USSR"
+ sov_postwar_territory_bukovina:0 "Bukovina to USSR"
+ sov_postwar_territory_bessarabia:0 "Bessarabia to USSR"
+ sov_postwar_territory_pechenga:0 "Pechenga to USSR"
+ sov_postwar_territory_east_prussia_tt:0 "Königsberg becomes Kaliningrad. §YCost: 5 points§!"
+ sov_postwar_territory_silesia_tt:0 "Breslau and adjacent areas to Poland. §YCost: 5 points§!"
+ sov_postwar_territory_pomerania_tt:0 "Danzig, Stettin and coast to Poland. §YCost: 5 points§!"
+ sov_postwar_territory_oder_neisse_tt:0 "Poland gains all lands to the Oder-Neisse. §YCost: 10 points§!"
+ sov_postwar_territory_transcarpathia_tt:0 "Transcarpathian region to USSR. §YCost: 5 points§!"
+ sov_postwar_territory_bukovina_tt:0 "Confirmation of Bukovina transfer. §YCost: 3 points§!"
+ sov_postwar_territory_bessarabia_tt:0 "Confirmation of Bessarabia transfer. §YCost: 3 points§!"
+ sov_postwar_territory_pechenga_tt:0 "Territory from Finland to USSR. §YCost: 3 points§!"
+
+ # ============================================================
+ # SATELLITES
+ # ============================================================
+ sov_postwar_satellite_poland:0 "Poland — Satellite"
+ sov_postwar_satellite_czechoslovakia:0 "Czechoslovakia — Satellite"
+ sov_postwar_satellite_hungary:0 "Hungary — Satellite"
+ sov_postwar_satellite_romania:0 "Romania — Satellite"
+ sov_postwar_satellite_bulgaria:0 "Bulgaria — Satellite"
+ sov_postwar_satellite_yugoslavia_ally:0 "Yugoslavia — Ally"
+ sov_postwar_satellite_yugoslavia_forced:0 "Yugoslavia — Satellite"
+ sov_postwar_satellite_austria_zone:0 "Austria — USSR Zone"
+ sov_postwar_satellite_austria_neutral:0 "Austria — Neutral"
+ sov_postwar_satellite_poland_tt:0 "Poland becomes USSR satellite. §YCost: 10 points§!"
+ sov_postwar_satellite_czechoslovakia_tt:0 "Czechoslovakia becomes USSR satellite. §YCost: 8 points§!"
+ sov_postwar_satellite_hungary_tt:0 "Hungary becomes USSR satellite. §YCost: 8 points§!"
+ sov_postwar_satellite_romania_tt:0 "Romania becomes USSR satellite. §YCost: 8 points§!"
+ sov_postwar_satellite_bulgaria_tt:0 "Bulgaria becomes USSR satellite. §YCost: 6 points§!"
+ sov_postwar_satellite_yugoslavia_ally_tt:0 "Tito in power, Yugoslavia in the bloc as ally. §YCost: 5 points§!"
+ sov_postwar_satellite_yugoslavia_forced_tt:0 "§RTito removed§!, hard control over Yugoslavia. §YCost: 12 points§!"
+ sov_postwar_satellite_austria_zone_tt:0 "Half of Austria under USSR control. §YCost: 15 points§!"
+ sov_postwar_satellite_austria_neutral_tt:0 "Austria neutral. §GLowers world tension§! §YCost: 0 points§!"
+
+ # ============================================================
+ # OPTIONAL
+ # ============================================================
+ sov_postwar_optional_greece:0 "Greece — Zone of Influence"
+ sov_postwar_optional_norway:0 "Northern Norway — Zone"
+ sov_postwar_optional_greece_tt:0 "Greece enters USSR sphere of influence. §YCost: 15 points§!"
+ sov_postwar_optional_norway_tt:0 "Northern Norway under USSR control. §YCost: 5 points§!"
+
+ # ============================================================
+ # ASIA
+ # ============================================================
+ sov_postwar_korea_north:0 "North Korea — Satellite"
+ sov_postwar_korea_all:0 "All Korea — Satellite"
+ sov_postwar_korea_north_tt:0 "Standard 38th parallel division. North Korea as USSR satellite. §YCost: 10 points§!"
+ sov_postwar_korea_all_tt:0 "§RExtreme:§! all Korea under USSR control. Requires Seoul control. §YCost: 25 points§!"
+ sov_postwar_manchuria_china:0 "Manchuria to China"
+ sov_postwar_manchuria_soviet:0 "Manchuria — USSR Influence"
+ sov_postwar_manchuria_china_tt:0 "Manchuria returned to China. §GFree§!"
+ sov_postwar_manchuria_soviet_tt:0 "Autonomous Manchuria tag under USSR control. §YCost: 15 points§!"
+ sov_postwar_island_sakhalin:0 "South Sakhalin to USSR"
+ sov_postwar_island_kurils:0 "Kurils to USSR"
+ sov_postwar_island_port_arthur:0 "Port Arthur — USSR Base"
+ sov_postwar_island_hokkaido:0 "Joint Hokkaido Occupation"
+ sov_postwar_island_sakhalin_tt:0 "South Sakhalin to USSR. §YCost: 5 points§!"
+ sov_postwar_island_kurils_tt:0 "Kuril Islands to USSR. §YCost: 5 points§!"
+ sov_postwar_island_port_arthur_tt:0 "USSR naval base at Port Arthur. §YCost: 5 points§!"
+ sov_postwar_island_hokkaido_tt:0 "Northern Hokkaido — USSR occupation zone. §YCost: 20 points§!"
+
+ # ============================================================
+ # DASHBOARD
+ # ============================================================
+ sov_postwar_dashboard_europe_cities:0 "Key Cities: Europe"
+ sov_postwar_dashboard_asia_cities:0 "Key Cities: Asia"
+ sov_postwar_dashboard_influence:0 "Influence Breakdown"
+ sov_postwar_dashboard_points:0 "Points Balance"
+ sov_postwar_dashboard_europe_cities_tt:0 "§HKey Cities — Europe:§!\n\n§GBerlin§! (64) — 20 pts\n§GVienna§! (4) — 10 pts\n§GPrague§! (9) — 10 pts\nWarsaw (11) — 5 pts\nBudapest (43) — 5 pts\nBucharest (46) — 5 pts\nSofia (48) — 5 pts\nBelgrade (106) — 5 pts\nKönigsberg (63) — 5 pts\nBreslau (58) — 5 pts\nDanzig (13) — 5 pts\nStettin (55) — 3 pts\nDresden (57) — 3 pts\nLeipzig (56) — 3 pts\nMunich (53) — 3 pts\nHamburg (51) — 3 pts\nCopenhagen (37) — 3 pts\nNarvik (21) — 2 pts\n\n§YCheck map control — points only awarded for USSR-held cities.§!"
+ sov_postwar_dashboard_asia_cities_tt:0 "§HKey Cities — Asia:§!\n\nPyongyang (525) — 10 pts\nSeoul (527) — 10 pts\nHarbin (610) — 5 pts\nMukden (609) — 5 pts\nPort Arthur (608) — 5 pts\nSakhalin (403) — 5 pts\nKurils (404) — 5 pts\n\n§YCheck map control — points only awarded for USSR-held cities.§!"
+ sov_postwar_dashboard_influence_tt:0 "§HInfluence Breakdown:§!\n\n§YConference has not yet begun. Influence will be determined after Germany's capitulation.§!"
+ sov_postwar_dashboard_points_tt:0 "§HPoints Balance:§!\n\nEurope Points: [?SOV.sov_postwar_conference_points]\nAsia Points: [?SOV.sov_postwar_asia_points]\n\n§YSpend points on demands in the Postwar Settlement categories.§!"
+
+ # ============================================================
+ # EVENTS
+ # ============================================================
+ sov_postwar.1.t:0 "End of the Postwar Period"
+ sov_postwar.1.d:0 "The year 1960 begins. The postwar settlement period is over. The USSR is once again free to choose its foreign policy course."
+ sov_postwar.1.a:0 "A new era begins."
+ sov_postwar.2.t:0 "European Conference"
+ sov_postwar.2.d:0 "Germany has capitulated. The conference on postwar settlement in Europe begins. The USSR has [?SOV.sov_postwar_conference_points] influence points."
+ sov_postwar.2.a:0 "We shall determine Europe's fate."
+ sov_postwar.3.t:0 "Asian Conference"
+ sov_postwar.3.d:0 "Japan has capitulated. The conference on postwar settlement in Asia begins. The USSR has [?SOV.sov_postwar_asia_points] influence points."
+ sov_postwar.3.a:0 "We shall determine Asia's fate."
+ sov_postwar.4.t:0 "Conference Concluded"
+ sov_postwar.4.d:0 "All postwar settlement issues have been resolved. The world enters a new era."
+ sov_postwar.4.a:0 "So be it."

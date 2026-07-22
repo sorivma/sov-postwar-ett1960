@@ -1,0 +1,167 @@
+# Scripted Effects — Soviet Postwar Conference System
+# Part of sov-postwar-ett1960 submod
+
+# Calculate European conference points based on controlled key cities
+# Called on Germany capitulation
+sov_postwar_calculate_europe_points = {
+	SOV = {
+		set_variable = { sov_postwar_conference_points = 0 }
+		
+		# Berlin (64) — 20 points, the grand prize
+		if = {
+			limit = { state = 64 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 20 }
+		}
+		# Vienna (4) — 10 points
+		if = {
+			limit = { state = 4 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 10 }
+		}
+		# Prague (9) — 10 points
+		if = {
+			limit = { state = 9 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 10 }
+		}
+		# Warsaw (11) — 5 points
+		if = {
+			limit = { state = 11 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Budapest (43) — 5 points
+		if = {
+			limit = { state = 43 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Bucharest (46) — 5 points
+		if = {
+			limit = { state = 46 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Sofia (48) — 5 points
+		if = {
+			limit = { state = 48 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Belgrade (106) — 5 points
+		if = {
+			limit = { state = 106 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Königsberg (63) — 5 points
+		if = {
+			limit = { state = 63 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Breslau (58) — 5 points
+		if = {
+			limit = { state = 58 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Danzig (13) — 5 points
+		if = {
+			limit = { state = 13 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 5 }
+		}
+		# Stettin (55) — 3 points
+		if = {
+			limit = { state = 55 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 3 }
+		}
+		# Dresden (57) — 3 points
+		if = {
+			limit = { state = 57 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 3 }
+		}
+		# Leipzig (56) — 3 points
+		if = {
+			limit = { state = 56 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 3 }
+		}
+		# Munich (53) — 3 points
+		if = {
+			limit = { state = 53 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 3 }
+		}
+		# Hamburg (51) — 3 points
+		if = {
+			limit = { state = 51 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 3 }
+		}
+		# Copenhagen (37) — 3 points (if Denmark liberated)
+		if = {
+			limit = { state = 37 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 3 }
+		}
+		# Narvik (21) — 2 points (if Norway liberated)
+		if = {
+			limit = { state = 21 is_controlled_by = SOV }
+			change_variable = { sov_postwar_conference_points = 2 }
+		}
+		
+		# Add obligation bonuses (stored in sov_postwar_obligation_<country> variables)
+		# Each obligation variable holds the influence value (0-50)
+		if = {
+			limit = { check_variable = { sov_postwar_obligation_poland > 0 } }
+			change_variable = { sov_postwar_conference_points = 0 }
+			add_to_variable = { sov_postwar_conference_points = sov_postwar_obligation_poland }
+		}
+	}
+}
+
+# Calculate Asian conference points based on controlled key cities
+# Called on Japan capitulation
+sov_postwar_calculate_asia_points = {
+	SOV = {
+		set_variable = { sov_postwar_asia_points = 0 }
+		
+		# Pyongyang (525) — 10 points
+		if = {
+			limit = { state = 525 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 10 }
+		}
+		# Seoul (527) — 10 points
+		if = {
+			limit = { state = 527 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 10 }
+		}
+		# Harbin (610) — 5 points
+		if = {
+			limit = { state = 610 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 5 }
+		}
+		# Mukden (609) — 5 points
+		if = {
+			limit = { state = 609 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 5 }
+		}
+		# Port Arthur (608) — 5 points
+		if = {
+			limit = { state = 608 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 5 }
+		}
+		# Sakhalin (403) — 5 points
+		if = {
+			limit = { state = 403 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 5 }
+		}
+		# Kurils (404) — 5 points
+		if = {
+			limit = { state = 404 is_controlled_by = SOV }
+			change_variable = { sov_postwar_asia_points = 5 }
+		}
+	}
+}
+
+# Subtract points from European conference pool
+sov_postwar_spend_europe_points = {
+	SOV = {
+		subtract_variable = { sov_postwar_conference_points = 0 }
+	}
+}
+
+# Subtract points from Asian conference pool
+sov_postwar_spend_asia_points = {
+	SOV = {
+		subtract_variable = { sov_postwar_asia_points = 0 }
+	}
+}
