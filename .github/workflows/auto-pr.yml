@@ -1,0 +1,71 @@
+# Auto-create Pull Request from feature/* → develop
+name: Auto PR — Feature → Develop
+
+on:
+  push:
+    branches:
+      - 'feature/**'
+      - 'feat/**'
+
+permissions:
+  pull-requests: write
+  contents: write
+
+jobs:
+  auto-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Create Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BRANCH="${{ github.ref_name }}"
+          # Extract feature name from branch
+          FEATURE_NAME=$(echo "$BRANCH" | sed 's|feature/||; s|feat/||')
+          
+          # Check if PR already exists
+          EXISTING=$(gh pr list --base develop --head "$BRANCH" --json number --jq '.[0].number')
+          
+          if [ -z "$EXISTING" ]; then
+            gh pr create \
+              --base develop \
+              --head "$BRANCH" \
+              --title "feat: ${FEATURE_NAME}" \
+              --body "Automated PR from \`$BRANCH\` → \`develop\`
+
+          ## Changes
+          - Auto-generated from feature branch push
+          - Review and merge to integrate into develop
+
+          ## Checklist
+          - [ ] Mod loads without errors
+          - [ ] Localisation is complete" \
+              --label "feature,auto"
+            echo "PR created for $BRANCH → develop"
+          else
+            echo "PR #$EXISTING already exists for $BRANCH → develop"
+          fi
+
+  # Auto-merge develop → main on successful merge to develop
+  auto-merge-to-main:
+    needs: auto-pr
+    if: github.event_name == 'pull_request' && github.event.action == 'closed' && github.event.pull_request.merged == true && github.event.pull_request.base.ref == 'develop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Merge develop into main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git merge origin/develop --no-ff -m "chore: merge develop → main [skip ci]"
+          git push origin main

@@ -1,29 +1,8 @@
 # Decisions — Soviet Postwar Obligations System
 # Part of sov-postwar-ett1960 submod
-#
-# Category: sov_postwar_obligations
-# Opened when sov_postwar_phase_counteroffensive flag is set
-# One decision per country variant, mutually exclusive within each country
 
-decision_categories = {
-	sov_postwar_obligations = {
-		icon = 20
-		name = sov_postwar_obligations_category
-		
-		visible = {
-			has_global_flag = sov_postwar_phase_counteroffensive
-			tag = SOV
-		}
-		
-		priority = 10
-		
-		allowed = {
-			always = yes
-		}
-	}
-}
+sov_postwar_obligations = {
 
-decisions = {
 	# ============================================================
 	# POLAND (Warsaw — state 11)
 	# ============================================================
@@ -35,20 +14,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 11
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			11 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_poland_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -56,10 +26,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_poland = 40 }
 			custom_effect_tooltip = sov_postwar_obligation_poland_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_poland_b = {
@@ -69,20 +36,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 11
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			11 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_poland_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -90,10 +48,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_poland = 20 }
 			custom_effect_tooltip = sov_postwar_obligation_poland_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_poland_c = {
@@ -103,20 +58,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 11
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			11 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_poland_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -124,10 +70,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_poland = 10 }
 			custom_effect_tooltip = sov_postwar_obligation_poland_c_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	# ============================================================
@@ -141,20 +84,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 9
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			9 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_czechoslovakia_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -162,10 +96,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_czechoslovakia = 40 }
 			custom_effect_tooltip = sov_postwar_obligation_czechoslovakia_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_czechoslovakia_b = {
@@ -175,20 +106,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 9
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			9 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_czechoslovakia_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -196,10 +118,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_czechoslovakia = 20 }
 			custom_effect_tooltip = sov_postwar_obligation_czechoslovakia_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_czechoslovakia_c = {
@@ -209,20 +128,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 9
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			9 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_czechoslovakia_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -230,10 +140,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_czechoslovakia = 10 }
 			custom_effect_tooltip = sov_postwar_obligation_czechoslovakia_c_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	# ============================================================
@@ -247,20 +154,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 43
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			43 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_hungary_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -268,10 +166,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_hungary = 35 }
 			custom_effect_tooltip = sov_postwar_obligation_hungary_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_hungary_b = {
@@ -281,20 +176,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 43
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			43 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_hungary_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -302,10 +188,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_hungary = 20 }
 			custom_effect_tooltip = sov_postwar_obligation_hungary_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	# ============================================================
@@ -319,20 +202,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 46
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			46 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_romania_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -340,10 +214,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_romania = 35 }
 			custom_effect_tooltip = sov_postwar_obligation_romania_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_romania_b = {
@@ -353,20 +224,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 46
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			46 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_romania_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -374,10 +236,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_romania = 15 }
 			custom_effect_tooltip = sov_postwar_obligation_romania_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	# ============================================================
@@ -391,20 +250,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 48
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			48 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_bulgaria_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -412,10 +262,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_bulgaria = 40 }
 			custom_effect_tooltip = sov_postwar_obligation_bulgaria_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_bulgaria_b = {
@@ -425,20 +272,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 48
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			48 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_bulgaria_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -446,10 +284,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_bulgaria = 20 }
 			custom_effect_tooltip = sov_postwar_obligation_bulgaria_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	# ============================================================
@@ -463,20 +298,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 106
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			106 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_yugoslavia_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -484,10 +310,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_yugoslavia = 50 }
 			custom_effect_tooltip = sov_postwar_obligation_yugoslavia_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_yugoslavia_b = {
@@ -497,20 +320,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 106
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			106 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_yugoslavia_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -518,10 +332,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_yugoslavia = 25 }
 			custom_effect_tooltip = sov_postwar_obligation_yugoslavia_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	# ============================================================
@@ -535,20 +346,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 4
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			4 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_austria_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -556,10 +358,7 @@ decisions = {
 			set_variable = { sov_postwar_obligation_austria = 20 }
 			custom_effect_tooltip = sov_postwar_obligation_austria_a_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 	
 	sov_postwar_obligation_austria_b = {
@@ -569,20 +368,11 @@ decisions = {
 		available = {
 			tag = SOV
 			has_global_flag = sov_postwar_phase_counteroffensive
-			state = 4
-			OR = {
-				is_controlled_by = SOV
-				is_controlled_by = ROOT
-			}
+			4 = { OR = { is_controlled_by = SOV is_controlled_by = ROOT } }
 			NOT = { has_global_flag = sov_postwar_obligation_austria_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
-		
 		fire_only_once = yes
 		
 		complete_effect = {
@@ -590,9 +380,6 @@ decisions = {
 			set_variable = { sov_postwar_obligation_austria = 0 }
 			custom_effect_tooltip = sov_postwar_obligation_austria_b_tt
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
+		ai_will_do = { factor = 1 }
 	}
 }

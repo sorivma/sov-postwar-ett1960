@@ -1,0 +1,43 @@
+# Decision Categories — Soviet Postwar Conference
+# Part of sov-postwar-ett1960 submod
+# These define the visual categories; actual decisions live in ../sov_postwar_*.txt
+
+sov_postwar_obligations = {
+	priority = 10
+	picture = GFX_decision_category_generic
+	visible = {
+		tag = SOV
+		has_global_flag = sov_postwar_phase_counteroffensive
+	}
+}
+
+sov_postwar_europe_settlement = {
+	priority = 20
+	picture = GFX_decision_category_generic
+	visible = {
+		tag = SOV
+		has_global_flag = sov_postwar_germany_capitulated
+	}
+}
+
+sov_postwar_asia_settlement = {
+	priority = 21
+	picture = GFX_decision_category_generic
+	visible = {
+		tag = SOV
+		has_global_flag = sov_postwar_japan_capitulated
+	}
+}
+
+sov_postwar_conference_dashboard = {
+	priority = 5
+	picture = GFX_decision_category_generic
+	visible = {
+		tag = SOV
+		OR = {
+			has_global_flag = sov_postwar_phase_counteroffensive
+			has_global_flag = sov_postwar_germany_capitulated
+			has_global_flag = sov_postwar_japan_capitulated
+		}
+	}
+}

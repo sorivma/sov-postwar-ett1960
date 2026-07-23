@@ -7,3 +7,19 @@ context: |
   Project: Submod adding post-war USSR content (1945-1960)
   Language: Russian for localisation, English optional
   Conventions: Focus IDs use SOV_postwar_*, events use sov_postwar.* namespace
+
+  Git workflow:
+  - Repo: https://github.com/sorivma/sov-postwar-ett1960
+  - Branches: main (production) ← develop (integration) ← feature/* (changes)
+  - Current branch: develop
+
+  opsx-sync automation (MUST execute on every /opsx-sync or sync step in /opsx-archive):
+  1. Copy delta specs from openspec/changes/<name>/specs/ → openspec/specs/
+  2. git add -A
+  3. git commit -m "feat: sync specs for <change-name>"
+  4. git push origin $(git branch --show-current)
+  5. If on feature/*: gh pr create --base develop --head <branch> --title "feat: <change-name>" --body "Specs synced from change."
+  6. If PR already exists for this branch: gh pr edit --title "feat: <change-name> (updated)"
+  7. If on develop: merge to main via PR if not already open
+
+  This ensures every synced change is committed, pushed, and has an open PR for review.

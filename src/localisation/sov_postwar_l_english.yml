@@ -182,3 +182,25 @@
  sov_postwar.4.t:0 "Conference Concluded"
  sov_postwar.4.d:0 "All postwar settlement issues have been resolved. The world enters a new era."
  sov_postwar.4.a:0 "So be it."
+
+ # ============================================================
+ # TEST EVENTS
+ # ============================================================
+ sov_postwar.10.t:0 "TEST: Counteroffensive"
+ sov_postwar.10.d:0 "Counteroffensive phase activated."
+ sov_postwar.10.a:0 "OK"
+ sov_postwar.11.t:0 "TEST: Germany Capitulation"
+ sov_postwar.11.d:0 "European conference activated."
+ sov_postwar.11.a:0 "OK"
+ sov_postwar.12.t:0 "TEST: Japan Capitulation"
+ sov_postwar.12.d:0 "Asian conference activated."
+ sov_postwar.12.a:0 "OK"
+ sov_postwar.13.t:0 "TEST: Europe Points"
+ sov_postwar.13.d:0 "80 points granted for European conference."
+ sov_postwar.13.a:0 "OK"
+ sov_postwar.14.t:0 "TEST: Asia Points"
+ sov_postwar.14.d:0 "40 points granted for Asian conference."
+ sov_postwar.14.a:0 "OK"
+ sov_postwar.15.t:0 "TEST: Lift War Lock"
+ sov_postwar.15.d:0 "War declaration lock lifted."
+ sov_postwar.15.a:0 "OK"

@@ -1,0 +1,90 @@
+# Dashboard — Non-interactive info decisions
+# Part of sov-postwar-ett1960 submod
+
+sov_postwar_conference_dashboard = {
+
+	sov_postwar_dashboard_europe_cities = {
+		icon = 23
+		name = sov_postwar_dashboard_europe_cities
+		
+		available = { always = no }
+		
+		visible = {
+			tag = SOV
+			OR = {
+				has_global_flag = sov_postwar_phase_counteroffensive
+				has_global_flag = sov_postwar_germany_capitulated
+			}
+		}
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = sov_postwar_dashboard_europe_cities_tt
+		}
+		ai_will_do = { factor = 0 }
+	}
+	
+	sov_postwar_dashboard_asia_cities = {
+		icon = 23
+		name = sov_postwar_dashboard_asia_cities
+		
+		available = { always = no }
+		
+		visible = {
+			tag = SOV
+			has_global_flag = sov_postwar_phase_counteroffensive
+		}
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = sov_postwar_dashboard_asia_cities_tt
+		}
+		ai_will_do = { factor = 0 }
+	}
+	
+	sov_postwar_dashboard_influence = {
+		icon = 23
+		name = sov_postwar_dashboard_influence
+		
+		available = { always = no }
+		
+		visible = {
+			tag = SOV
+			OR = {
+				has_global_flag = sov_postwar_phase_counteroffensive
+				has_global_flag = sov_postwar_germany_capitulated
+			}
+		}
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = sov_postwar_dashboard_influence_tt
+		}
+		ai_will_do = { factor = 0 }
+	}
+	
+	sov_postwar_dashboard_points = {
+		icon = 23
+		name = sov_postwar_dashboard_points
+		
+		available = { always = no }
+		
+		visible = {
+			tag = SOV
+			OR = {
+				has_global_flag = sov_postwar_germany_capitulated
+				has_global_flag = sov_postwar_japan_capitulated
+			}
+		}
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = sov_postwar_dashboard_points_tt
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
