@@ -225,117 +225,36 @@ $modFileContent = $modFileLines -join "`n"
 Write-Step ".mod file created: $modFilePath" "ok"
 
 # ============================================================
-# STEP 3: Register in Paradox Launcher
+# STEP 3: Register in Paradox Launcher (Python — safe, non-destructive)
 # ============================================================
 
 Write-Host ""
 Write-Host "--- Launcher Registration ---" -ForegroundColor Cyan
 
 $launcherSettingsPath = Join-Path $userDir "launcher-settings.json"
+$pythonScript = Join-Path $PSScriptRoot "update_launcher.py"
 
-if (-not (Test-Path $launcherSettingsPath)) {
-    Write-Step "launcher-settings.json not found -- creating new" "warn"
-    $settings = @{
-        mods = @()
-        playsets = @()
-    }
+if (Get-Command python3 -ErrorAction SilentlyContinue) {
+    $pythonExe = "python3"
+} elseif (Get-Command python -ErrorAction SilentlyContinue) {
+    $pythonExe = "python"
 } else {
-    try {
-        $rawJson = Get-Content $launcherSettingsPath -Raw -Encoding UTF8
-        $settings = $rawJson | ConvertFrom-Json -Depth 10
-    } catch {
-        Write-Step "Failed to parse launcher-settings.json: $_" "err"
-        Write-Step "Backing up and creating new" "warn"
-        Copy-Item $launcherSettingsPath "$launcherSettingsPath.bak" -Force
-        $settings = @{
-            mods = @()
-            playsets = @()
+    Write-Step "Python not found -- skipping launcher registration" "err"
+    $script:Errors.Add("Python required for launcher-settings.json") | Out-Null
+}
+
+if ($pythonExe) {
+    $result = & $pythonExe $pythonScript $userDir $modName $modRegistryId $playsetName 2>&1
+    foreach ($line in $result) {
+        if ($line -match "^OK:") {
+            Write-Step ($line -replace "^OK: ", "") "ok"
+        } elseif ($line -match "^WARN:") {
+            Write-Step ($line -replace "^WARN: ", "") "warn"
+        } elseif ($line -match "^ERR:") {
+            Write-Step ($line -replace "^ERR: ", "") "err"
+            $script:Errors.Add($line) | Out-Null
         }
     }
-}
-
-# Ensure mods array exists
-if (-not $settings.mods) {
-    $settings | Add-Member -MemberType NoteProperty -Name "mods" -Value @() -Force
-}
-
-# Check if mod entry already exists
-$existingMod = $settings.mods | Where-Object { $_.gameRegistryId -eq $modRegistryId }
-if ($existingMod) {
-    $existingMod.enabled = $true
-    Write-Step "Mod already registered -- enabled" "ok"
-} else {
-    $newMod = @{
-        displayName = $modName
-        enabled = $true
-        gameRegistryId = $modRegistryId
-        steamId = $null
-    }
-    $settings.mods += $newMod
-    Write-Step "Mod added to launcher mods list" "ok"
-}
-
-# Ensure playsets is a direct array
-if (-not $settings.playsets) {
-    $settings | Add-Member -MemberType NoteProperty -Name "playsets" -Value @() -Force
-}
-
-# Convert to ArrayList for manipulation
-$playsets = [System.Collections.ArrayList]::new()
-foreach ($ps in $settings.playsets) {
-    $playsets.Add($ps) | Out-Null
-}
-
-# Find or create playset
-$targetPlayset = $null
-foreach ($ps in $playsets) {
-    if ($ps.name -eq $playsetName) {
-        $targetPlayset = $ps
-        break
-    }
-}
-
-if ($targetPlayset) {
-    Write-Step "Playset '$playsetName' found" "ok"
-} else {
-    $playsetId = [guid]::NewGuid().ToString()
-    $targetPlayset = @{
-        id = $playsetId
-        name = $playsetName
-        mods = @()
-    }
-    $playsets.Add($targetPlayset) | Out-Null
-    Write-Step "Playset '$playsetName' created (id: $playsetId)" "ok"
-}
-
-# Add mod to playset mods array
-if (-not $targetPlayset.mods) {
-    $targetPlayset | Add-Member -MemberType NoteProperty -Name "mods" -Value @() -Force
-}
-$playsetMods = [System.Collections.ArrayList]@($targetPlayset.mods)
-if ($modRegistryId -notin $playsetMods) {
-    $playsetMods.Add($modRegistryId) | Out-Null
-    $targetPlayset.mods = $playsetMods.ToArray()
-    Write-Step "Mod added to playset '$playsetName'" "ok"
-} else {
-    Write-Step "Mod already in playset '$playsetName'" "ok"
-}
-
-# Update playsets array
-$settings.playsets = $playsets.ToArray()
-
-# Set as active playset
-$settings | Add-Member -MemberType NoteProperty -Name "activePlaysetId" -Value $targetPlayset.id -Force
-Write-Step "Playset '$playsetName' set as active" "ok"
-
-# Save JSON
-try {
-    $jsonOutput = $settings | ConvertTo-Json -Depth 10
-    [System.IO.File]::WriteAllText($launcherSettingsPath, $jsonOutput, $utf8NoBom)
-    Write-Step "launcher-settings.json saved" "ok"
-} catch {
-    Write-Step "Failed to save launcher-settings.json: $_" "err"
-    $script:Errors.Add("Could not write launcher-settings.json -- is the launcher running?") | Out-Null
 }
 
 # ============================================================
