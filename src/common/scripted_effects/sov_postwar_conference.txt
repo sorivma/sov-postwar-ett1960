@@ -152,16 +152,5 @@ sov_postwar_calculate_asia_points = {
 	}
 }
 
-# Subtract points from European conference pool
-sov_postwar_spend_europe_points = {
-	SOV = {
-		subtract_variable = { sov_postwar_conference_points = 0 }
-	}
-}
-
-# Subtract points from Asian conference pool
-sov_postwar_spend_asia_points = {
-	SOV = {
-		subtract_variable = { sov_postwar_asia_points = 0 }
-	}
-}
+# These spending effects are placeholders — actual deduction done via change_variable in decisions
+# Usage: SOV = { change_variable = { sov_postwar_conference_points = -N } }

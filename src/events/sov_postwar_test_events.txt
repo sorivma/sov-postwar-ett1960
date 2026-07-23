@@ -1,0 +1,129 @@
+# Test Events — Quick conference system testing
+# Part of sov-postwar-ett1960 submod
+#
+# Usage in console:
+#   event sov_postwar.10   — trigger counteroffensive phase
+#   event sov_postwar.11   — trigger Germany capitulation
+#   event sov_postwar.12   — trigger Japan capitulation
+#   event sov_postwar.13   — give 80 Europe conference points
+#   event sov_postwar.14   — give 40 Asia conference points
+#   event sov_postwar.15   — lift rails lock
+
+namespace = sov_postwar
+
+# Trigger counteroffensive phase
+country_event = {
+	id = sov_postwar.10
+	title = sov_postwar.10.t
+	desc = sov_postwar.10.d
+	picture = GFX_report_event_generic_news
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SOV
+	}
+	
+	option = {
+		name = sov_postwar.10.a
+		set_global_flag = sov_postwar_phase_counteroffensive
+	}
+}
+
+# Trigger Germany capitulation + calculate points
+country_event = {
+	id = sov_postwar.11
+	title = sov_postwar.11.t
+	desc = sov_postwar.11.d
+	picture = GFX_report_event_generic_treaty
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SOV
+	}
+	
+	option = {
+		name = sov_postwar.11.a
+		set_global_flag = sov_postwar_germany_capitulated
+		set_global_flag = sov_postwar_rails_active
+		sov_postwar_calculate_europe_points = yes
+	}
+}
+
+# Trigger Japan capitulation + calculate points
+country_event = {
+	id = sov_postwar.12
+	title = sov_postwar.12.t
+	desc = sov_postwar.12.d
+	picture = GFX_report_event_generic_treaty
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SOV
+	}
+	
+	option = {
+		name = sov_postwar.12.a
+		set_global_flag = sov_postwar_japan_capitulated
+		sov_postwar_calculate_asia_points = yes
+	}
+}
+
+# Give 80 Europe points
+country_event = {
+	id = sov_postwar.13
+	title = sov_postwar.13.t
+	desc = sov_postwar.13.d
+	picture = GFX_report_event_generic_news
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SOV
+	}
+	
+	option = {
+		name = sov_postwar.13.a
+		set_variable = { sov_postwar_conference_points = 80 }
+	}
+}
+
+# Give 40 Asia points
+country_event = {
+	id = sov_postwar.14
+	title = sov_postwar.14.t
+	desc = sov_postwar.14.d
+	picture = GFX_report_event_generic_news
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SOV
+	}
+	
+	option = {
+		name = sov_postwar.14.a
+		set_variable = { sov_postwar_asia_points = 40 }
+	}
+}
+
+# Lift rails lock
+country_event = {
+	id = sov_postwar.15
+	title = sov_postwar.15.t
+	desc = sov_postwar.15.d
+	picture = GFX_report_event_generic_news
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SOV
+	}
+	
+	option = {
+		name = sov_postwar.15.a
+		clr_global_flag = sov_postwar_rails_active
+	}
+}
