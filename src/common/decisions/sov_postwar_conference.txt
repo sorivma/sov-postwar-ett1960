@@ -1,21 +1,8 @@
-# Decisions — Soviet Postwar Conference Settlements
+# European Settlement Decisions
 # Part of sov-postwar-ett1960 submod
 
-decisions = {
-	# ============================================================
-	# CATEGORY: European Settlement
-	# ============================================================
-	sov_postwar_europe_settlement = {
-		icon = 21
-		name = sov_postwar_europe_settlement_category
-		
-		visible = {
-			tag = SOV
-			has_global_flag = sov_postwar_germany_capitulated
-		}
-		
-		allowed = { always = yes }
-	
+sov_postwar_europe_settlement = {
+
 	# ============================================================
 	# GERMANY DIVISION
 	# ============================================================
@@ -31,7 +18,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_germany_divided }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -55,7 +41,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_germany_divided }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -107,7 +92,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_rhine_demilitarized }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -130,7 +114,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_reparations_industry }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -153,7 +136,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_reparations_science }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -177,7 +159,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_berlin_gdr }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -204,7 +185,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_east_prussia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -227,7 +207,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_silesia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -250,7 +229,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_pomerania_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -273,7 +251,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_oder_neisse_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -296,7 +273,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_transcarpathia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -319,7 +295,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_bukovina_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -342,7 +317,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_bessarabia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -365,7 +339,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_territory_pechenga_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -392,7 +365,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_poland_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -415,7 +387,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_czechoslovakia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -438,7 +409,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_hungary_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -461,7 +431,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_romania_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -484,7 +453,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_bulgaria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -507,7 +475,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_yugoslavia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -531,7 +498,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_yugoslavia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -555,7 +521,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_austria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -578,7 +543,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_satellite_austria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -645,328 +609,4 @@ decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
-	
-	} # end europe_settlement category
-	
-	# ============================================================
-	# CATEGORY: Asian Settlement
-	# ============================================================
-	sov_postwar_asia_settlement = {
-		icon = 22
-		name = sov_postwar_asia_settlement_category
-		
-		visible = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-		}
-		
-		allowed = { always = yes }
-	
-	# ============================================================
-	# KOREA
-	# ============================================================
-	
-	sov_postwar_korea_north = {
-		icon = 22
-		name = sov_postwar_korea_north
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 9 }
-			NOT = { has_global_flag = sov_postwar_korea_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_korea_done
-			set_global_flag = sov_postwar_korea_divided
-			change_variable = { sov_postwar_asia_points = -10 }
-			custom_effect_tooltip = sov_postwar_korea_north_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	sov_postwar_korea_all = {
-		icon = 22
-		name = sov_postwar_korea_all
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 24 }
-			NOT = { has_global_flag = sov_postwar_korea_done }
-		}
-		
-		visible = {
-			527 = { is_controlled_by = SOV }
-		}
-		
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_korea_done
-			set_global_flag = sov_postwar_korea_unified
-			change_variable = { sov_postwar_asia_points = -25 }
-			custom_effect_tooltip = sov_postwar_korea_all_tt
-		}
-		ai_will_do = { factor = 0 }
-	}
-	
-	# ============================================================
-	# MANCHURIA
-	# ============================================================
-	
-	sov_postwar_manchuria_china = {
-		icon = 22
-		name = sov_postwar_manchuria_china
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			NOT = { has_global_flag = sov_postwar_manchuria_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_manchuria_done
-			set_global_flag = sov_postwar_manchuria_china
-			custom_effect_tooltip = sov_postwar_manchuria_china_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	sov_postwar_manchuria_soviet = {
-		icon = 22
-		name = sov_postwar_manchuria_soviet
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 14 }
-			NOT = { has_global_flag = sov_postwar_manchuria_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_manchuria_done
-			set_global_flag = sov_postwar_manchuria_soviet
-			change_variable = { sov_postwar_asia_points = -15 }
-			custom_effect_tooltip = sov_postwar_manchuria_soviet_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	# ============================================================
-	# ISLANDS
-	# ============================================================
-	
-	sov_postwar_island_sakhalin = {
-		icon = 22
-		name = sov_postwar_island_sakhalin
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 4 }
-			NOT = { has_global_flag = sov_postwar_island_sakhalin_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_island_sakhalin_done
-			change_variable = { sov_postwar_asia_points = -5 }
-			custom_effect_tooltip = sov_postwar_island_sakhalin_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	sov_postwar_island_kurils = {
-		icon = 22
-		name = sov_postwar_island_kurils
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 4 }
-			NOT = { has_global_flag = sov_postwar_island_kurils_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_island_kurils_done
-			change_variable = { sov_postwar_asia_points = -5 }
-			custom_effect_tooltip = sov_postwar_island_kurils_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	sov_postwar_island_port_arthur = {
-		icon = 22
-		name = sov_postwar_island_port_arthur
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 4 }
-			NOT = { has_global_flag = sov_postwar_island_port_arthur_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_island_port_arthur_done
-			change_variable = { sov_postwar_asia_points = -5 }
-			custom_effect_tooltip = sov_postwar_island_port_arthur_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	sov_postwar_island_hokkaido = {
-		icon = 22
-		name = sov_postwar_island_hokkaido
-		
-		available = {
-			tag = SOV
-			has_global_flag = sov_postwar_japan_capitulated
-			check_variable = { sov_postwar_asia_points > 19 }
-			NOT = { has_global_flag = sov_postwar_island_hokkaido_done }
-		}
-		
-		visible = { always = yes }
-		cost = 0
-		fire_only_once = yes
-		
-		complete_effect = {
-			set_global_flag = sov_postwar_island_hokkaido_done
-			change_variable = { sov_postwar_asia_points = -20 }
-			custom_effect_tooltip = sov_postwar_island_hokkaido_tt
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	} # end asia_settlement category
-	
-	# ============================================================
-	# CATEGORY: Dashboard (info only, non-interactive)
-	# ============================================================
-	sov_postwar_conference_dashboard = {
-		icon = 23
-		name = sov_postwar_conference_dashboard_category
-		
-		visible = {
-			tag = SOV
-			OR = {
-				has_global_flag = sov_postwar_phase_counteroffensive
-				has_global_flag = sov_postwar_germany_capitulated
-				has_global_flag = sov_postwar_japan_capitulated
-			}
-		}
-		
-		allowed = { always = yes }
-	
-	sov_postwar_dashboard_europe_cities = {
-		icon = 23
-		name = sov_postwar_dashboard_europe_cities
-		
-		available = { always = no }
-		
-		visible = {
-			tag = SOV
-			OR = {
-				has_global_flag = sov_postwar_phase_counteroffensive
-				has_global_flag = sov_postwar_germany_capitulated
-			}
-		}
-		
-		cost = 0
-		
-		complete_effect = {
-			custom_effect_tooltip = sov_postwar_dashboard_europe_cities_tt
-		}
-		ai_will_do = { factor = 0 }
-	}
-	
-	sov_postwar_dashboard_asia_cities = {
-		icon = 23
-		name = sov_postwar_dashboard_asia_cities
-		
-		available = { always = no }
-		
-		visible = {
-			tag = SOV
-			has_global_flag = sov_postwar_phase_counteroffensive
-		}
-		
-		cost = 0
-		
-		complete_effect = {
-			custom_effect_tooltip = sov_postwar_dashboard_asia_cities_tt
-		}
-		ai_will_do = { factor = 0 }
-	}
-	
-	sov_postwar_dashboard_influence = {
-		icon = 23
-		name = sov_postwar_dashboard_influence
-		
-		available = { always = no }
-		
-		visible = {
-			tag = SOV
-			OR = {
-				has_global_flag = sov_postwar_phase_counteroffensive
-				has_global_flag = sov_postwar_germany_capitulated
-			}
-		}
-		
-		cost = 0
-		
-		complete_effect = {
-			custom_effect_tooltip = sov_postwar_dashboard_influence_tt
-		}
-		ai_will_do = { factor = 0 }
-	}
-	
-	sov_postwar_dashboard_points = {
-		icon = 23
-		name = sov_postwar_dashboard_points
-		
-		available = { always = no }
-		
-		visible = {
-			tag = SOV
-			OR = {
-				has_global_flag = sov_postwar_germany_capitulated
-				has_global_flag = sov_postwar_japan_capitulated
-			}
-		}
-		
-		cost = 0
-		
-		complete_effect = {
-			custom_effect_tooltip = sov_postwar_dashboard_points_tt
-		}
-		ai_will_do = { factor = 0 }
-	}
-	
-	} # end dashboard category
 }

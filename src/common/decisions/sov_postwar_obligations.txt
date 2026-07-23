@@ -1,24 +1,8 @@
 # Decisions — Soviet Postwar Obligations System
 # Part of sov-postwar-ett1960 submod
-# Category opened when sov_postwar_phase_counteroffensive flag is set
 
-decisions = {
-	# ============================================================
-	# CATEGORY: Obligations
-	# ============================================================
-	sov_postwar_obligations = {
-		icon = 20
-		name = sov_postwar_obligations_category
-		
-		visible = {
-			tag = SOV
-			has_global_flag = sov_postwar_phase_counteroffensive
-		}
-		
-		allowed = {
-			always = yes
-		}
-	
+sov_postwar_obligations = {
+
 	# ============================================================
 	# POLAND (Warsaw — state 11)
 	# ============================================================
@@ -34,10 +18,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_poland_done }
 		}
 		
-		visible = {
-			always = yes
-		}
-		
 		cost = 0
 		fire_only_once = yes
 		
@@ -46,7 +26,6 @@ decisions = {
 			set_variable = { sov_postwar_obligation_poland = 40 }
 			custom_effect_tooltip = sov_postwar_obligation_poland_a_tt
 		}
-		
 		ai_will_do = { factor = 1 }
 	}
 	
@@ -61,7 +40,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_poland_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -84,7 +62,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_poland_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -111,7 +88,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_czechoslovakia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -134,7 +110,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_czechoslovakia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -157,7 +132,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_czechoslovakia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -184,7 +158,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_hungary_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -207,7 +180,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_hungary_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -234,7 +206,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_romania_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -257,7 +228,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_romania_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -284,7 +254,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_bulgaria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -307,7 +276,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_bulgaria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -334,7 +302,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_yugoslavia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -357,7 +324,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_yugoslavia_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -384,7 +350,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_austria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -407,7 +372,6 @@ decisions = {
 			NOT = { has_global_flag = sov_postwar_obligation_austria_done }
 		}
 		
-		visible = { always = yes }
 		cost = 0
 		fire_only_once = yes
 		
@@ -418,6 +382,4 @@ decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
-	
-	} # end sov_postwar_obligations category
 }

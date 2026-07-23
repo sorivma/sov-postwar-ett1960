@@ -1,0 +1,199 @@
+# Asian Settlement Decisions
+# Part of sov-postwar-ett1960 submod
+
+sov_postwar_asia_settlement = {
+
+	# ============================================================
+	# KOREA
+	# ============================================================
+	
+	sov_postwar_korea_north = {
+		icon = 22
+		name = sov_postwar_korea_north
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 9 }
+			NOT = { has_global_flag = sov_postwar_korea_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_korea_done
+			set_global_flag = sov_postwar_korea_divided
+			change_variable = { sov_postwar_asia_points = -10 }
+			custom_effect_tooltip = sov_postwar_korea_north_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	sov_postwar_korea_all = {
+		icon = 22
+		name = sov_postwar_korea_all
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 24 }
+			NOT = { has_global_flag = sov_postwar_korea_done }
+		}
+		
+		visible = {
+			527 = { is_controlled_by = SOV }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_korea_done
+			set_global_flag = sov_postwar_korea_unified
+			change_variable = { sov_postwar_asia_points = -25 }
+			custom_effect_tooltip = sov_postwar_korea_all_tt
+		}
+		ai_will_do = { factor = 0 }
+	}
+	
+	# ============================================================
+	# MANCHURIA
+	# ============================================================
+	
+	sov_postwar_manchuria_china = {
+		icon = 22
+		name = sov_postwar_manchuria_china
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			NOT = { has_global_flag = sov_postwar_manchuria_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_manchuria_done
+			set_global_flag = sov_postwar_manchuria_china
+			custom_effect_tooltip = sov_postwar_manchuria_china_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	sov_postwar_manchuria_soviet = {
+		icon = 22
+		name = sov_postwar_manchuria_soviet
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 14 }
+			NOT = { has_global_flag = sov_postwar_manchuria_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_manchuria_done
+			set_global_flag = sov_postwar_manchuria_soviet
+			change_variable = { sov_postwar_asia_points = -15 }
+			custom_effect_tooltip = sov_postwar_manchuria_soviet_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	# ============================================================
+	# ISLANDS
+	# ============================================================
+	
+	sov_postwar_island_sakhalin = {
+		icon = 22
+		name = sov_postwar_island_sakhalin
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 4 }
+			NOT = { has_global_flag = sov_postwar_island_sakhalin_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_island_sakhalin_done
+			change_variable = { sov_postwar_asia_points = -5 }
+			custom_effect_tooltip = sov_postwar_island_sakhalin_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	sov_postwar_island_kurils = {
+		icon = 22
+		name = sov_postwar_island_kurils
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 4 }
+			NOT = { has_global_flag = sov_postwar_island_kurils_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_island_kurils_done
+			change_variable = { sov_postwar_asia_points = -5 }
+			custom_effect_tooltip = sov_postwar_island_kurils_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	sov_postwar_island_port_arthur = {
+		icon = 22
+		name = sov_postwar_island_port_arthur
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 4 }
+			NOT = { has_global_flag = sov_postwar_island_port_arthur_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_island_port_arthur_done
+			change_variable = { sov_postwar_asia_points = -5 }
+			custom_effect_tooltip = sov_postwar_island_port_arthur_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	sov_postwar_island_hokkaido = {
+		icon = 22
+		name = sov_postwar_island_hokkaido
+		
+		available = {
+			tag = SOV
+			has_global_flag = sov_postwar_japan_capitulated
+			check_variable = { sov_postwar_asia_points > 19 }
+			NOT = { has_global_flag = sov_postwar_island_hokkaido_done }
+		}
+		
+		cost = 0
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_global_flag = sov_postwar_island_hokkaido_done
+			change_variable = { sov_postwar_asia_points = -20 }
+			custom_effect_tooltip = sov_postwar_island_hokkaido_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
